@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>🖥️ نظم المعلومات — Neon Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-inner">
+        <h1>🖥️ نظم المعلومات</h1>
+        <p class="subtitle">دليلك التفاعلي — تعلم، اختبر وطور مهاراتك</p>
+        <nav class="cta-row">
+          <a class="btn" href="#skills">ابدأ هنا</a>
+          <a class="btn ghost" href="#quiz">اختبار المعلومات</a>
+        </nav>
+      </div>
+      <div class="neon-orb"></div>
+    </header>
+
+    <main class="container">
+      <section id="overview" class="panel">
+        <h2>ما هي نظم المعلومات؟</h2>
+        <p class="lead">مجموعة عناصر تعمل معًا لجمع ومعالجة وتوزيع المعلومات لدعم اتخاذ القرار.</p>
+
+        <div class="card-grid" id="overview-cards">
+          <article class="card tilt">
+            <img src="images/data.jpg" alt="Data" />
+            <h3>📊 إدارة البيانات</h3>
+            <p>تنظيم، تنظيف، وتحليل البيانات بطرق احترافية.</p>
+          </article>
+          <article class="card tilt">
+            <img src="images/security.jpg" alt="Security" />
+            <h3>🔐 الأمن السيبراني</h3>
+            <p>حماية الأنظمة من الهجمات وتأمين البيانات الحساسة.</p>
+          </article>
+          <article class="card tilt">
+            <img src="images/cloud.jpg" alt="Cloud" />
+            <h3>☁️ الحوسبة السحابية</h3>
+            <p>نماذج استضافة مرنة وقابلة للتوسع على السحابة.</p>
+          </article>
+          <article class="card tilt">
+            <img src="images/ai.jpg" alt="AI" />
+            <h3>🤖 الذكاء الاصطناعي</h3>
+            <p>نماذج تعلم آلي لاستخراج رؤى واتخاذ قرارات أسرع.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="panel">
+        <h2>✨ مهارات يجب تعلمها</h2>
+        <div class="skills-grid" id="skills-grid">
+          <div class="skill-card tilt">
+            <img src="images/skill-data.jpg" alt="">
+            <div><h4>تحليل البيانات</h4><p>SQL، Python، وPower BI لتحليل البيانات.</p></div>
+          </div>
+          <div class="skill-card tilt">
+            <img src="images/skill-security.jpg" alt="">
+            <div><h4>الأمن السيبراني</h4><p>مبادئ التشفير، جدران الحماية واختبار الاختراق.</p></div>
+          </div>
+          <div class="skill-card tilt">
+            <img src="images/skill-cloud.jpg" alt="">
+            <div><h4>الحوسبة السحابية</h4><p>AWS/Azure/GCP ونماذج النشر.</p></div>
+          </div>
+          <div class="skill-card tilt">
+            <img src="images/skill-ai.jpg" alt="">
+            <div><h4>الذكاء الاصطناعي</h4><p>التعلم الآلي، النمذجة، وMLOps.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="timeline" class="panel">
+        <h2>📅 مسار التعلم المقترح</h2>
+        <div class="timeline" id="timelineItems">
+          <div class="tl-item">ابدأ بتعلم أساسيات البرمجة وقواعد البيانات</div>
+          <div class="tl-item">انتقل لتحليل البيانات وأدوات BI</div>
+          <div class="tl-item">تعلم أساسيات الأمن السحابي والشبكات</div>
+          <div class="tl-item">طبق مشاريع صغيرة وشاركها في GitHub</div>
+        </div>
+      </section>
+
+      <section id="careers" class="panel">
+        <h2>الفرص الوظيفية</h2>
+        <div class="card-grid">
+          <article class="card tilt"><h3>محلل نظم</h3><p>تحليل وتصميم حلول تقنية.</p></article>
+          <article class="card tilt"><h3>مطور برمجيات</h3><p>بناء التطبيقات والواجهات.</p></article>
+          <article class="card tilt"><h3>مهندس أمن معلومات</h3><p>حماية الأنظمة والشبكات.</p></article>
+        </div>
+      </section>
+
+      <section id="quiz" class="panel">
+        <div class="quiz-header">
+          <h2>📝 اختبار تفاعلي — Neon Quiz</h2>
+          <div class="quiz-controls">
+            <div class="score" id="score">0 / 30</div>
+            <div class="buttons">
+              <button id="startBtn" class="btn">ابدأ</button>
+              <button id="resetBtn" class="btn ghost">إعادة</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="quizArea"></div>
+        <div id="quizSummary" class="summary" style="display:none"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="owner">mai-design21</span> — Built with 💖</p>
+    </footer>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
